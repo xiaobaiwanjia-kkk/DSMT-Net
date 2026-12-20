@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Black">
+    <option name="sdkName" value="Py39_Torch1.10_cu11.3" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="SSH (sftp://root@connect.bjb3.seetacloud.com:28048/root/autodl-tmp/conda/envs/htd-dmcg-origal/bin/python)" project-jdk-type="Python SDK" />
+</project>
